@@ -1,0 +1,111 @@
+/* Base styles */
+:root {
+  background: #121212;
+  color: white;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+#root {
+  width: 100%;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 15px;
+  gap: 15px;
+  box-sizing: border-box;
+  min-height: 100vh;
+}
+
+/* Telemetry: Horizontal Row */
+.telemetry {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+  width: 100%;
+}
+
+.chip {
+  background: #252525;
+  padding: 12px 5px;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: bold;
+  font-family: monospace;
+  border: 1px solid #333;
+  font-size: 0.9rem;
+}
+
+/* Visualizer: Make it square-ish and visible */
+.visualizer {
+  background: #000;
+  border: 2px solid #444;
+  border-radius: 15px;
+  width: 100%;
+  aspect-ratio: 1 / 1; /* Keeps it square */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* Controls Section */
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+button {
+  border: none;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.1s active;
+  font-size: 1rem;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+.record-btn {
+  padding: 20px;
+  font-size: 1.2rem;
+}
+
+.start { background: #4CAF50; color: white; }
+.stop { background: #f44336; color: white; animation: blink 1s infinite; }
+
+/* Grid for Waypoints */
+.waypoint-btns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.waypoint-btns button {
+  background: #333;
+  color: #fff;
+  border: 1px solid #444;
+  padding: 15px 5px;
+}
+
+.export-btn {
+  background: #2196F3;
+  color: white;
+  padding: 15px;
+  margin-top: 5px;
+}
+
+@keyframes blink { 50% { opacity: 0.7; } }
+
+/* PC Specific: center the app on screen */
+@media (min-width: 768px) {
+  .app {
+    padding-top: 50px;
+  }
+}

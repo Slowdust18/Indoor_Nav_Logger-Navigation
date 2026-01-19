@@ -1,0 +1,92 @@
+{
+    "hospital_name": "SIMS Hospital Prototype",
+    "floor": 1,
+    "nodes": [
+        {
+            "id": "NODE_0",
+            "x": 0,
+            "y": -0.1,
+            "label": "Entrance"
+        },
+        {
+            "id": "NODE_1",
+            "x": -0.47,
+            "y": -21.57,
+            "label": "Corner"
+        },
+        {
+            "id": "NODE_2",
+            "x": 4.58,
+            "y": -21.88,
+            "label": "Corner"
+        },
+        {
+            "id": "NODE_3",
+            "x": 4.7,
+            "y": -31.67,
+            "label": "Corner"
+        },
+        {
+            "id": "NODE_4",
+            "x": 10.83,
+            "y": -35.46,
+            "label": "Corner"
+        },
+        {
+            "id": "NODE_5",
+            "x": 14.41,
+            "y": -35.13,
+            "label": "Corner"
+        },
+        {
+            "id": "NODE_6",
+            "x": 14.9,
+            "y": -42.43,
+            "label": "Destination"
+        }
+    ],
+    "hallways": [
+        {
+            "id": "HALL_1",
+            "from": "NODE_0",
+            "to": "NODE_1",
+            "length_m": 21.48,
+            "width_m": 0.6
+        },
+        {
+            "id": "HALL_2",
+            "from": "NODE_1",
+            "to": "NODE_2",
+            "length_m": 5.06,
+            "width_m": 0.6
+        },
+        {
+            "id": "HALL_3",
+            "from": "NODE_2",
+            "to": "NODE_3",
+            "length_m": 9.79,
+            "width_m": 0.6
+        },
+        {
+            "id": "HALL_4",
+            "from": "NODE_3",
+            "to": "NODE_4",
+            "length_m": 7.21,
+            "width_m": 0.6
+        },
+        {
+            "id": "HALL_5",
+            "from": "NODE_4",
+            "to": "NODE_5",
+            "length_m": 3.6,
+            "width_m": 0.6
+        },
+        {
+            "id": "HALL_6",
+            "from": "NODE_5",
+            "to": "NODE_6",
+            "length_m": 7.32,
+            "width_m": 0.6
+        }
+    ]
+}
